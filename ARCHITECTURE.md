@@ -1,4 +1,4 @@
-# Proje Mimarisi (ARCHITECTURE)
+﻿# Proje Mimarisi (ARCHITECTURE)
 
 > **Oluşturan:** Geliştirme Ekibi
 > **Tarih:** 2026-05-06
