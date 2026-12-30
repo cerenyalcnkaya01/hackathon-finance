@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-check:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check Python syntax
+        shell: pwsh
+        run: |
+          $files = Get-ChildItem -Path main.py, api_server.py, download_model.py, python_core/*.py, ekleme/*.py -File
+          python -m py_compile $files.FullName
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "9.0.x"
+
+      - name: Build WPF Desktop UI (Release)
+        run: dotnet build csharp_ui/csharp_ui.csproj -c Release

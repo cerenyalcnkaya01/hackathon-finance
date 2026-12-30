@@ -1,4 +1,4 @@
-﻿#include "indicators.hpp"
+#include "indicators.hpp"
 #include <cmath>
 #include <stdexcept>
 #include <algorithm>

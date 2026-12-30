@@ -1,13 +1,10 @@
-# Prerequisites
-*.d
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-
-# Build results
+# Build & Binary Outputs
+bin/
+obj/
+build/
+dist/
+out/
 [Dd]ebug/
-[Dd]ebugPublic/
 [Rr]elease/
 [Rr]eleases/
 x64/
@@ -17,33 +14,46 @@ x86/
 [Aa][Rr][Mm]64/
 bld/
 
-[Oo]bj/
-[Ll]og/
-[Ll]ogs/
-build/
-
-dist/
-out/
-.next/
-node_modules/
-
-
-# Visual Studio files
-.vs/
+# Compiled binaries & symbols
+*.exe
+*.dll
+*.dylib
+*.pyd
 *.pdb
+*.so
+*.o
+*.obj
+*.lib
+*.out
+*.app
+*.exp
+*.ilk
+*.res
+*.ncb
+
+# Visual Studio / .NET / IDE
+.vs/
+.vscode/
+.idea/
+*.d
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 *.idb
 *.opendb
 *.db-shm
 *.db-wal
+*.log
+[Ll]og/
+[Ll]ogs/
 
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
-*.so
 .Python
 develop-eggs/
-dist/
 downloads/
 eggs/
 .eggs/
@@ -60,52 +70,22 @@ share/python-wheels/
 MANIFEST
 
 # Virtual environments
+.venv/
 venv/
 env/
 ENV/
 env.bak/
 venv.bak/
-.venv/
-
-# C++ and Compiled Binaries
-*.o
-*.obj
-*.exe
-*.dll
-*.lib
-*.out
-*.app
-*.dylib
-*.pyd
-*.exp
-*.ilk
-*.res
-*.ncb
 
 # Docker
 .docker/
 docker-compose.override.yml
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# AI & IDE
-.vscode/
-.idea/
-
-*.log
-
 # LLM Models
-models/
+/models/
 *.gguf
 
-# Pipeline output & Caches (charts, JSON)
+# Pipeline Output & Caches
 output/
 ekleme/*.json
 ekleme/*.html
@@ -119,8 +99,15 @@ ekleme/*.html
 *.cache
 *.json.bak
 
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 
-# User specific
+# Temp files
 *.tmp
 *.temp
-
